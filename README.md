@@ -176,11 +176,11 @@ pip install -r requirements.txt
 Example:
 
 ```env
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=edusphere_db
-DB_USER=celine
-DB_PASSWORD=celine123
+DB_HOST=lo....
+DB_PORT=5....
+DB_NAME=e....
+DB_USER=c....
+DB_PASSWORD=c....
 ```
 
 ⚠️ This **WILL change per user**:
